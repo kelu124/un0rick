@@ -28,7 +28,7 @@ The pic0rick is the current recommended board in the un0rick family. It replaces
 | **TGC amplifier** | AD8331 — 7.5 dB to 55.5 dB variable gain |
 | **TGC control** | MCP4812 SPI DAC |
 | **Pulse generation** | Three-level pulser via MD1210 + TC6320 (on pulser PMOD board) |
-| **Pulse voltage** | +-25 V (via HV generation board) |
+| **Pulse voltage** | ±24 V, 48 V swing (via HV generation board) |
 | **Input protection** | HV clipping on receive path |
 | **PMOD connectors** | 1x single (pulser), 1x double (VGA, MUX, PSRAM, or custom) |
 | **Data interface** | USB (serial) |
@@ -48,7 +48,7 @@ The pic0rick is a modular three-board system:
 
 **Pulser board** (single PMOD) — Generates the transmit pulse on behalf of the main board. Uses a pair of MD1210 + TC6320 to produce three-level pulses. Requires the HV board for high-voltage supply.
 
-**HV board** — A simple +-25V generation board that plugs into the pulser board. Provides the high-voltage rail needed for pulse generation.
+**HV board** — A simple ±24 V generation board (+24 V and −24 V rails) that plugs into the pulser board. Provides the high-voltage rail needed for pulse generation.
 
 The signal chain works as follows:
 
@@ -141,6 +141,7 @@ All design files are open source:
 
 * **Buy assembled**: Available on [Tindie](https://www.tindie.com/stores/kelu124/)
 * **Build your own**: All KiCad files and BOM are in the [GitHub repository](https://github.com/kelu124/pic0rick/)
+* **FAQ**: [Answers to common questions](http://un0rick.cc/pic0rick/faq) — what's in the box, connectors, transducers, voltages
 * **Questions?** Reach out on [Slack](https://join.slack.com/t/usdevkit/shared_invite/zt-2g501obl-z53YHyGOOMZjeCXuXzjZow) or email [orders@un0rick.cc](mailto:orders@un0rick.cc)
 
 ---

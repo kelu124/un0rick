@@ -21,7 +21,7 @@ This page is aimed at NDT engineers and technicians evaluating the hardware for 
 | **ADC resolution** | 10-bit | Adequate for flaw detection; not for precision amplitude measurements |
 | **TGC range** | 7.5 – 55.5 dB (AD8331) or 0 – 92 dB (lit3-32 with AD8332) | Programmable gain curve compensates for depth attenuation |
 | **Pulse type** | Three-level bipolar (MD1210 + TC6320) | Suitable for standard contact and immersion transducers |
-| **Pulse voltage** | +-25 V (pic0rick HV board) / up to +-100 V (lit3rick, un0rick) | Higher voltage = deeper penetration in attenuating materials |
+| **Pulse voltage** | ±24 V (pic0rick HV board) / up to +-100 V (lit3rick, un0rick) | Higher voltage = deeper penetration in attenuating materials |
 | **TX/RX modes** | Pulse-echo (single element) or through-transmission (dual path) | Remove the TX/RX jumper for dual-element operation |
 | **Repetition rate** | Configurable, up to ~400 Hz | Adjustable via firmware |
 | **Data output** | USB serial (pic0rick) / SPI to Raspberry Pi (un0rick, lit3rick) | Raw waveform data, post-processing on host computer |
@@ -124,7 +124,7 @@ The un0rick hardware is **not** a replacement for certified commercial flaw dete
 | **Software** | Python scripts, customizable | Polished GUI, gating, DAC, reporting |
 | **ADC** | 60 Msps, 10-bit | 100–250+ Msps, 10–12-bit |
 | **Gain** | 48 dB (AD8331) or 92 dB (AD8332) | 80–110 dB typical |
-| **Pulse voltage** | +-25 V (pic0rick) to +-100 V | Up to +-400 V |
+| **Pulse voltage** | ±24 V (pic0rick) to +-100 V | Up to +-400 V |
 | **Gating / DAC curves** | Manual in software | Built-in, real-time |
 | **Regulatory use** | No — research and prototyping only | Yes — meets inspection standards |
 

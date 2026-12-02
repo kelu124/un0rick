@@ -100,7 +100,7 @@ The full list is in the datasheet errata. The ones that matter when you use the 
 | **Controller** | RP2354A + PIC32AK | RP2040 / RP2350 |
 | **ADC** | 12-bit, ~25 Msps (on-chip) | 10-bit, 60 Msps |
 | **Gain** | 0–42.5 dB, 9 steps | AD8331 TGC, 7.5–55.5 dB |
-| **Pulser** | +5 V, 3-level, on board | ±25 V, 3-level, PMOD + HV board |
+| **Pulser** | +5 V, 3-level, on board | ±24 V, 3-level, PMOD + HV board |
 | **Form factor** | Single badge-sized board | Main board + PMODs |
 | **Best for** | Workshops, teaching, low-cost experiments | NDT, prototyping, deeper targets |
 

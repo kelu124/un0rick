@@ -222,7 +222,7 @@ Several HV supply designs were developed during the project for generating the t
 
 | Design | Output | Input | Notes | Repository |
 |---|---|---|---|---|
-| **pic0rick HV board** | +-25 V | 5 V (USB) | Recommended for pic0rick | Included in [pic0rick repo](https://github.com/kelu124/pic0rick/) |
+| **pic0rick HV board** | ±24 V | 5 V (USB) | Recommended for pic0rick | Included in [pic0rick repo](https://github.com/kelu124/pic0rick/) |
 | **LM3478 boost** | +-90 V (adjustable 80–200 V) | 5 V | Higher voltage for deeper penetration | [GitHub](https://github.com/kelu124/lm3478) |
 | **HV9150** | Adjustable HV output | 5 V | Alternative HV source | [GitHub](https://github.com/kelu124/HV9150DevKit) |
 | **DRV8662** | 250 V unipolar | 5 V | Minimal BOM cost | [GitHub](https://github.com/kelu124/DRV8662-devkit) |

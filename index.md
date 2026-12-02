@@ -26,6 +26,7 @@ The current board is the **[pic0rick](http://un0rick.cc/pic0rick)** — an RP204
 | **Learn and build my first echo** | [Get started](http://un0rick.cc/getting-started) — everything you need to go from zero to your first ultrasound acquisition |
 | **Evaluate this for research** | [Research](http://un0rick.cc/research) — 30+ citing papers, BibTeX entries, and a community map |
 | **Use this for NDT or prototyping** | [pic0rick specs](http://un0rick.cc/pic0rick) — hardware specs, block diagram, and board comparison |
+| **Run an ultrasound workshop** | [minus](http://un0rick.cc/minus) — a badge-sized, single-board, low-cost pulse-echo platform (prototype) |
 | **See what others have built** | [Use cases](http://un0rick.cc/use_cases) — pulse-echo, tomography, NDT, array imaging |
 
 ---
@@ -55,6 +56,7 @@ The project has evolved through several hardware iterations, each solving a spec
 | 2020–2024 | [lit3rick](http://un0rick.cc/lit3rick) | Smaller RPi pHAT format (iCE40 UP5K) — cheaper, no onboard HV |
 | 2021–2024 | [lit3-32](http://un0rick.cc/lit3-32) | High-gain variant with AD8332 — 92 dB, for weak signals |
 | 2024–now | **[pic0rick](http://un0rick.cc/pic0rick)** | **RP2040-based — no FPGA, Arduino-like, lowest cost and complexity** |
+| 2026– | [minus](http://un0rick.cc/minus) | Badge-sized RP2354A + PIC32AK board for workshops — on-board +5 V pulser, prototype |
 
 Each older board is documented under [Legacy boards](http://un0rick.cc/older). For new projects, we recommend the **pic0rick**.
 
