@@ -21,8 +21,8 @@ Before you begin, make sure you have the following:
 | **HV board** | Generates ±24 V (+24 V and −24 V rails) for the pulser. Plugs into the pulser board |
 | **A single-element ultrasound transducer** | Any single-element probe in the 1–10 MHz range will work. See [compatible probes](http://un0rick.cc/probes) for suggestions |
 | **SMA cable** | To connect the transducer to the board's receive SMA connector |
-| **SMA connectors** | Coax connectors for both the pulser and the AFE boards, where to connect your cables  |
-| **2.54 connectors** | The 2.54mm usual headers, I use them 90° angle as you can see below, female on the AFE board, male on the PMOD smaller boards |
+| **SMA connectors** | 2x SMA female, edge-mount (not SMP): one on the pulser board (transmit), one on the main board (receive). Not included in the kit |
+| **2.54 mm headers** | Angled (90°), not included in the kit. **Main board**: a 2x20 female (the edge uses 2x19 positions). **Pulser board**: a 2x8 male (cut from a 2x10 strip), with only the 6-pin row and the 2-pin pair at the end used. **HV board ↔ pulser**: short male/female headers. Pull out unused pins with tweezers before soldering. See the [FAQ](http://un0rick.cc/pic0rick/faq#which-connectors-do-i-need-to-buy) for part links |
 | **rp2350/rp2040** | THe usual form factor, to assemble the board and get your microcontroler of choice |
 | **USB cable** | For power and data connection to your computer |
 | **A computer** | Any OS with Python 3 installed (Windows, macOS, Linux) |
@@ -194,7 +194,7 @@ Then here's the checklist, containing information I'd need to help your troubles
 
 ## Before assembly
 
-You will need to get a few headers, a raspberry pico, and SMA connectors
+You will need a few headers (a 2x20 angled female for the main board, a 2x8 angled male for the pulser board, and short male/female headers for the HV board), a Raspberry Pi Pico (already fitted on current kits), and two SMA edge connectors. Part links are in the [FAQ](http://un0rick.cc/pic0rick/faq#which-connectors-do-i-need-to-buy).
 
 ![](https://raw.githubusercontent.com/kelu124/pic0rick/refs/heads/main/docs/images/assembly/Step1.jpg)
 
