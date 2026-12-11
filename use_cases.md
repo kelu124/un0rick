@@ -126,7 +126,7 @@ If you want to build your own custom acquisition hardware based on the un0rick a
 
 ## Related resources
 
-* [Getting started guide](http://un0rick.cc/getting-started) — set up your pic0rick from scratch
+* [Getting started guide](https://un0rick.cc/pic0rick/getting-started) — set up your pic0rick from scratch
 * [Compatible probes](http://un0rick.cc/probes) — transducers tested with the hardware
 * [Research papers](http://un0rick.cc/research) — academic publications using these setups
 * [Community](http://un0rick.cc/partners) — ask questions and share results

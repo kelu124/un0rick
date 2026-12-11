@@ -13,7 +13,7 @@ has_children: true
 
 The pic0rick is the current recommended board in the un0rick family. It replaces the FPGA-based designs with an RP2040/RP2350 microcontroller, delivering comparable ultrasound acquisition performance at a fraction of the cost and complexity — with no FPGA toolchains or specialized hardware knowledge required.
 
-**New to the project?** Start with the [Getting started guide](http://un0rick.cc/getting-started) for a step-by-step walkthrough from unboxing to your first echo.
+**New to the project?** Start with the [Getting started guide](https://un0rick.cc/pic0rick/getting-started) for a step-by-step walkthrough from unboxing to your first echo.
 
 ![pic0rick assembled](https://raw.githubusercontent.com/kelu124/pic0rick/refs/heads/main/docs/images/20240406_153634.jpg)
 

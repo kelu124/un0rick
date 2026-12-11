@@ -153,7 +153,7 @@ For the full list, see the [Research page](http://un0rick.cc/research).
 
 ## Getting started with NDT
 
-1. Follow the [Getting started guide](http://un0rick.cc/getting-started) to set up your pic0rick and verify basic pulse-echo operation
+1. Follow the [Getting started guide](https://un0rick.cc/pic0rick/getting-started) to set up your pic0rick and verify basic pulse-echo operation
 2. Switch to a dual-element NDT probe and remove the TX/RX jumper
 3. Apply couplant gel and place the probe on your test piece
 4. Adjust the TGC gain curve to optimize signal-to-noise ratio at your target depth

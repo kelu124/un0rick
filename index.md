@@ -23,7 +23,7 @@ The current board is the **[pic0rick](http://un0rick.cc/pic0rick)** — an RP204
 
 | I want to... | Go here |
 |---|---|
-| **Learn and build my first echo** | [Get started](http://un0rick.cc/getting-started) — everything you need to go from zero to your first ultrasound acquisition |
+| **Learn and build my first echo** | [Get started](https://un0rick.cc/pic0rick/getting-started) — everything you need to go from zero to your first ultrasound acquisition |
 | **Evaluate this for research** | [Research](http://un0rick.cc/research) — 30+ citing papers, BibTeX entries, and a community map |
 | **Use this for NDT or prototyping** | [pic0rick specs](http://un0rick.cc/pic0rick) — hardware specs, block diagram, and board comparison |
 | **Run an ultrasound workshop** | [minus](http://un0rick.cc/minus) — a badge-sized, single-board, low-cost pulse-echo platform (prototype) |

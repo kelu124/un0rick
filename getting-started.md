@@ -1,7 +1,9 @@
 ---
 layout: default
 title: Get started
-nav_order: 2
+parent: pic0rick
+nav_order: 1
+permalink: /pic0rick/getting-started
 ---
 
 # Get started with the pic0rick
