@@ -18,7 +18,7 @@ Before you begin, make sure you have the following:
 
 | Item | Notes |
 |---|---|
-| **pic0rick main board** | Available on [Tindie](https://www.tindie.com/stores/kelu124/) or build from [KiCad sources](https://github.com/kelu124/pic0rick/) |
+| **pic0rick main board** | Available on [Tindie](https://www.tindie.com/products/kelu124/pic0rick-a-pico-ultrasound-pulse-echo-system/) or build from [KiCad sources](https://github.com/kelu124/pic0rick/) |
 | **Pulser board** | Connects via the single PMOD header — generates the transmit pulse |
 | **HV board** | Generates ±24 V (+24 V and −24 V rails) for the pulser. Plugs into the pulser board |
 | **A single-element ultrasound transducer** | Any single-element probe in the 1–10 MHz range will work. See [compatible probes](http://un0rick.cc/probes) for suggestions |

@@ -27,7 +27,7 @@ You get all three boards:
 
 The board colours depend on the batch, for all three boards, so yours may not match the photos.
 
-Whether a Pico comes fitted on the main board also depends on the batch: the option is given on the [Tindie page](https://www.tindie.com/stores/kelu124/).
+Whether a Pico comes fitted on the main board also depends on the batch: the option is given on the [Tindie page](https://www.tindie.com/products/kelu124/pic0rick-a-pico-ultrasound-pulse-echo-system/).
 
 The boards come **without connectors**, so you can fit the ones that suit your setup. Fitting them takes a little soldering, nothing complicated. Once you add them, the result is the assembly shown in [the physical assembly of the device](https://un0rick.cc/pic0rick/getting-started#the-physical-assembly-of-the-device).
 
@@ -84,7 +84,7 @@ Not of the assembled boards. KiCad gives you the panel, but not the boards with 
 
 ### How is the Pico mounted?
 
-It depends on the batch: the option is given on the [Tindie page](https://www.tindie.com/stores/kelu124/). Some users fit SMD headers so that the Pico can be removed.
+It depends on the batch: the option is given on the [Tindie page](https://www.tindie.com/products/kelu124/pic0rick-a-pico-ultrasound-pulse-echo-system/). Some users fit SMD headers so that the Pico can be removed.
 
 ### How do the boards stack, and where are the mounting holes?
 

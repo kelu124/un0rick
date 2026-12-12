@@ -139,7 +139,7 @@ All design files are open source:
 
 ## Get one
 
-* **Buy assembled**: Available on [Tindie](https://www.tindie.com/stores/kelu124/)
+* **Buy assembled**: Available on [Tindie](https://www.tindie.com/products/kelu124/pic0rick-a-pico-ultrasound-pulse-echo-system/)
 * **Build your own**: All KiCad files and BOM are in the [GitHub repository](https://github.com/kelu124/pic0rick/)
 * **FAQ**: [Answers to common questions](http://un0rick.cc/pic0rick/faq) — what's in the box, connectors, transducers, voltages
 * **Questions?** Reach out on [Slack](https://join.slack.com/t/usdevkit/shared_invite/zt-2g501obl-z53YHyGOOMZjeCXuXzjZow) or email [orders@un0rick.cc](mailto:orders@un0rick.cc)
