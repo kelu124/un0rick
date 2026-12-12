@@ -21,11 +21,13 @@ Answers to the questions people most often ask before and after ordering a pic0r
 
 You get all three boards:
 
-* the **main (receive) board**, black: RP2350, 60 Msps 10-bit ADC and AD8331 TGC amplifier;
-* the **pulser (transmit) board**, yellow: MD1210 + TC6320;
-* the **HV board**, which generates the +24 V and −24 V rails. Its colour changes between batches (blue in the current one).
+* the **main (receive) board**: RP2350, 60 Msps 10-bit ADC and AD8331 TGC amplifier;
+* the **pulser (transmit) board**: MD1210 + TC6320;
+* the **HV board**, which generates the +24 V and −24 V rails.
 
-In the current batch an **RP2350 (Pico 2) is already fitted** on the main board. If a listing still says the kit comes without a Pico, that line is out of date.
+The board colours depend on the batch, for all three boards, so yours may not match the photos.
+
+Whether a Pico comes fitted on the main board also depends on the batch: the option is given on the [Tindie page](https://www.tindie.com/stores/kelu124/).
 
 The boards come **without connectors**, so you can fit the ones that suit your setup. Fitting them takes a little soldering, nothing complicated. Once you add them, the result is the assembly shown in [the physical assembly of the device](https://un0rick.cc/pic0rick/getting-started#the-physical-assembly-of-the-device).
 
@@ -35,8 +37,8 @@ The connectors **are required** to run the system, and **they are not part of th
 
 | Where | Connector | Example |
 |---|---|---|
-| Main (black) board | 2x20 **female**, angled, 2.54 mm. The board edge uses 2x19 positions | [AliExpress](https://fr.aliexpress.com/item/1005013180202557.html) |
-| Pulser (yellow) board | 2x8 **male**, angled, 2.54 mm (cut from a 2x10 strip) | [2x10 strip on AliExpress](https://fr.aliexpress.com/item/4000908360057.html) |
+| Main (receive) board | 2x20 **female**, angled, 2.54 mm. The board edge uses 2x19 positions | [AliExpress](https://fr.aliexpress.com/item/1005013180202557.html) |
+| Pulser (transmit) board | 2x8 **male**, angled, 2.54 mm, with the unused pins pulled out with tweezers | [AliExpress](https://fr.aliexpress.com/item/1005006134114792.html) |
 | HV board ↔ pulser board | 2.54 mm headers, **male and female** | [AliExpress](https://fr.aliexpress.com/item/1005006434232108.html) |
 | Transmit and receive | **SMA female, edge-mount** (not SMP) | [AliExpress](https://fr.aliexpress.com/item/10000000835065.html), or e.g. Amphenol 132255-11 |
 
@@ -56,7 +58,7 @@ Everything is in the [pic0rick GitHub repository](https://github.com/kelu124/pic
 
 ### How much is shipping, and where does it ship from?
 
-The latest batch ships from the fab in China. Shipping to the US is usually around USD 50; as another example, UPS to Tanzania is about USD 53.
+The latest batch ships from the fab in China. Shipping worldwide is around USD 50–70, by UPS as a tracked courier.
 
 Production is moving to [Elecrow](https://www.elecrow.com/pic0rick.html). The previous fab in Houston does not handle fulfilment, so kits can't be shipped from the US.
 
@@ -82,7 +84,7 @@ Not of the assembled boards. KiCad gives you the panel, but not the boards with 
 
 ### How is the Pico mounted?
 
-The Pico is soldered flat on the main board, without headers. Some users fit SMD headers instead so that the Pico can be removed.
+It depends on the batch: the option is given on the [Tindie page](https://www.tindie.com/stores/kelu124/). Some users fit SMD headers so that the Pico can be removed.
 
 ### How do the boards stack, and where are the mounting holes?
 
