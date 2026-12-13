@@ -19,8 +19,8 @@ Not sure where to start? [Pulse-echo](http://un0rick.cc/UseCase/pulse_echo) is t
 | [Pulse-echo / A-mode](http://un0rick.cc/UseCase/pulse_echo) | Send a pulse, receive the echo, measure time-of-flight | Beginner | Any (pic0rick recommended) |
 | [Non-destructive testing](http://un0rick.cc/UseCase/NDT) | Detect cracks, voids, and thickness in solid materials | Intermediate | Any (dual-element probe recommended) |
 | [Tomography](http://un0rick.cc/UseCase/tomo) | Reconstruct cross-sectional images from multiple angles | Intermediate | Any + rotation stage |
-| [Array imaging](http://un0rick.cc/UseCase/array) | Drive multiple transducers for synthetic aperture beamforming | Advanced | pic0rick + MUX PMOD |
-| [Transducer characterization](http://un0rick.cc/UseCase/probe_testing) | Evaluate probe frequency response, bandwidth, and sensitivity | Intermediate | Any |
+| Array imaging | Drive multiple transducers for synthetic aperture beamforming | Advanced | pic0rick + MUX PMOD |
+| Transducer characterization | Evaluate probe frequency response, bandwidth, and sensitivity | Intermediate | Any |
 | [M5Stack platform](http://un0rick.cc/UseCase/m5stack) | Arduino-connected standalone display | Intermediate | un0rick + M5Stack |
 
 ---
