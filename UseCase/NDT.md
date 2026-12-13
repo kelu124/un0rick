@@ -1,8 +1,8 @@
 ---
 layout: default
-title: NDT
-parent: Use Cases 
-nav_order: 3
+title: un0rick NDT
+parent: un0rick
+nav_order: 11
 ---
 
 

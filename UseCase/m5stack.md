@@ -1,8 +1,8 @@
 ---
 layout: default
-title: M5stack Platform 
-parent: Use Cases
-nav_order: 5
+title: un0rick M5stack platform
+parent: un0rick
+nav_order: 12
 ---
 
 [Original experiment source](https://github.com/kelu124/echomods/tree/master/matty/m5stack/20190113a)

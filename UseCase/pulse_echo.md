@@ -1,8 +1,8 @@
 ---
 layout: default
-title: Pulse-echo
-parent: Use Cases
-nav_order: 1
+title: un0rick pulse-echo
+parent: un0rick
+nav_order: 9
 ---
 
 # Using the hardware for pulse-echo experiments

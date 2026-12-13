@@ -2,7 +2,6 @@
 layout: default
 title: Use Cases
 nav_order: 5
-has_children: true
 ---
 
 # Use cases
@@ -23,7 +22,6 @@ Not sure where to start? [Pulse-echo](http://un0rick.cc/UseCase/pulse_echo) is t
 | [Array imaging](http://un0rick.cc/UseCase/array) | Drive multiple transducers for synthetic aperture beamforming | Advanced | pic0rick + MUX PMOD |
 | [Transducer characterization](http://un0rick.cc/UseCase/probe_testing) | Evaluate probe frequency response, bandwidth, and sensitivity | Intermediate | Any |
 | [M5Stack platform](http://un0rick.cc/UseCase/m5stack) | Arduino-connected standalone display | Intermediate | un0rick + M5Stack |
-| [DIY boards](http://un0rick.cc/UseCase/custom) | Build your own custom acquisition hardware | Advanced | Custom |
 
 ---
 
@@ -102,12 +100,6 @@ See also: [Compatible probes](http://un0rick.cc/probes) for a list of transducer
 The un0rick board can be connected to an [M5Stack](https://m5stack.com/) for a portable, standalone display. The M5Stack communicates with the board over SPI and displays A-mode waveforms on its built-in screen.
 
 [Full details →](http://un0rick.cc/UseCase/m5stack)
-
-### DIY boards
-
-If you want to build your own custom acquisition hardware based on the un0rick architecture, the design files are fully open source. Several community members have built derivative boards for specialized applications.
-
-[Full details →](http://un0rick.cc/UseCase/custom)
 
 ---
 
