@@ -1,0 +1,160 @@
+# PDFs to add by hand
+
+32 of the 55 papers on the research page (2026-12-30) could not be downloaded automatically.
+Save each one in this folder under the suggested name, then tick it off. The PDFs in this folder are git-ignored; only this list is tracked.
+
+- [ ] **A rp2040-based ultrasound pulse-echo acquisition device** (2024)
+  - DOI: [10.5281/zenodo.10968503](https://doi.org/10.5281/zenodo.10968503)
+  - Note: site refuses scripted downloads; should open in a browser (Zenodo, your own record)
+  - Save as: `2024-a-rp2040-based-ultrasound-pulse-echo-acquisition-device.pdf`
+- [ ] **lit3rick: an up5k ultrasound pulse-echo device** (2021)
+  - DOI: [10.5281/zenodo.5792245](https://doi.org/10.5281/zenodo.5792245)
+  - Note: site refuses scripted downloads; should open in a browser (Zenodo, your own record)
+  - Save as: `2021-lit3rick-an-up5k-ultrasound-pulse-echo-device.pdf`
+- [ ] **A low-cost, arduino-like dev-kit for single-element ultrasound imaging (updated)** (2021)
+  - DOI: [10.5281/zenodo.5792252](https://doi.org/10.5281/zenodo.5792252)
+  - Link: https://zenodo.org/records/5792252
+  - Note: site refuses scripted downloads; should open in a browser (Zenodo, your own record)
+  - Save as: `2021-a-low-cost-arduino-like-dev-kit-for-single-element-ultrasound-imaging.pdf`
+- [ ] **un0rick: open-source FPGA board for single element ultrasound imaging** (2019)
+  - DOI: [10.5281/zenodo.3364558](https://doi.org/10.5281/zenodo.3364558)
+  - Note: site refuses scripted downloads; should open in a browser (Zenodo, your own record)
+  - Save as: `2019-un0rick-open-source-fpga-board-for-single-element-ultrasound-imaging.pdf`
+- [ ] **Nondestructive test for quality control in laboratory-scale fabrication of laminated composites using programmable portable ultrasonic** (2025)
+  - DOI: [10.1016/j.ijlmm.2025.02.006](https://doi.org/10.1016/j.ijlmm.2025.02.006)
+  - Link: https://www.sciencedirect.com/science/article/pii/S2588840425000150
+  - Note: open access (CC BY-NC-ND); site refuses scripted downloads; should open in a browser
+  - Save as: `2025-nondestructive-test-for-quality-control-in-laboratory-scale.pdf`
+- [ ] **Development of a programmable open hardware device for ultrasonic-based NDT for internal defect detection in railway tracks** (2024)
+  - DOI: none found
+  - Link: https://digilib.itb.ac.id/gdl/view/83719/
+  - Note: thesis page opens but no PDF link found on it
+  - Save as: `2024-development-of-a-programmable-open-hardware-device-for-ultrasonic.pdf`
+- [ ] **Ultrasonic-based NDT system for quality control in fabrication of lead brick** (2024)
+  - DOI: [10.20527/sjmekinematika.v9i2.323](https://doi.org/10.20527/sjmekinematika.v9i2.323)
+  - Link: https://kinematika.ulm.ac.id/index.php/kinematika/article/view/323
+  - Note: site refuses scripted downloads; should open in a browser
+  - Save as: `2024-ultrasonic-based-ndt-system-for-quality-control-in-fabrication-of-lead.pdf`
+- [ ] **Defect detection in carbon fiber reinforced polymer using Pearson correlation from ultrasonic echo signals** (2024)
+  - DOI: [10.20527/sjmekinematika.v9i2.322](https://doi.org/10.20527/sjmekinematika.v9i2.322)
+  - Link: https://kinematika.ulm.ac.id/index.php/kinematika/article/view/322
+  - Note: site refuses scripted downloads; should open in a browser
+  - Save as: `2024-defect-detection-in-carbon-fiber-reinforced-polymer-using-pearson.pdf`
+- [ ] **Development of an open instrumentation system for ultrasonic testing in quality control of laboratory-scale laminated composite fabrication** (2024)
+  - DOI: none found
+  - Link: https://digilib.itb.ac.id/gdl/view_data/pengembangan-sistem-instrumentasi-terbuka-untuk-pengujian-ultrasonik-dalam-pengendalian-mutu-pembuatan-komposit-laminasi-skala-laboratorium
+  - Note: the thesis is split into 9 files (abstract, cover, chapters) in the library's page viewer; get them from a browser
+  - Save as: `2024-development-of-an-open-instrumentation-system-for-ultrasonic-testing.pdf`
+- [ ] **Evaluation of physical properties and image quality of a breast tissue phantom with glycerol-enhanced PVC plastisol for ultrasound imaging** (2025)
+  - DOI: [10.14366/usg.24096](https://doi.org/10.14366/usg.24096)
+  - Note: open access (CC BY-NC); also https://europepmc.org/articles/PMC12242360 ; site refuses scripted downloads; should open in a browser
+  - Save as: `2025-evaluation-of-physical-properties-and-image-quality-of-a-breast-tissue.pdf`
+- [ ] **Fabrication and evaluation of breast tissue equivalent phantoms for image quality assessment in ultrasound imaging** (2025)
+  - DOI: [10.1016/j.radi.2024.11.023](https://doi.org/10.1016/j.radi.2024.11.023)
+  - Link: https://scholar.unair.ac.id/en/publications/fabrication-and-evaluation-of-breast-tissue-equivalent-phantoms-f
+  - Note: closed access
+  - Save as: `2025-fabrication-and-evaluation-of-breast-tissue-equivalent-phantoms-for.pdf`
+- [ ] **Development and validation of a gel wax phantom to evaluate geometric accuracy and measurement of a hyperechoic target** (2024)
+  - DOI: [10.1007/s13246-023-01362-0](https://doi.org/10.1007/s13246-023-01362-0)
+  - Link: https://link.springer.com/article/10.1007/s13246-023-01362-0
+  - Note: publisher version not downloadable; the related arXiv preprint 2212.07073 is already in this folder
+  - Save as: `2024-development-and-validation-of-a-gel-wax-phantom-to-evaluate-geometric.pdf`
+- [ ] **Evaluation of physical properties and image of PVC as breast tissue equivalence for dual-modality (mammography and ultrasound)** (2023)
+  - DOI: [10.1007/s13246-023-01283-y](https://doi.org/10.1007/s13246-023-01283-y)
+  - Link: https://link.springer.com/article/10.1007/s13246-023-01283-y
+  - Note: publisher version not downloadable; no free copy found
+  - Save as: `2023-evaluation-of-physical-properties-and-image-of-pvc-as-breast-tissue.pdf`
+- [ ] **Technical program at Institut Teknologi Bandung** (2023)
+  - DOI: none found
+  - Link: https://repository.umj.ac.id/20855/1/LAPORAN%20KINERJA-PENUNJANG.pdf
+  - Note: site refuses scripted downloads; should open in a browser
+  - Save as: `2023-technical-program-at-institut-teknologi-bandung.pdf`
+- [ ] **Strategies for artifact correction and motion monitoring in MRI through innovations in RF coil design** (2022)
+  - DOI: none found
+  - Link: https://dukespace.lib.duke.edu/items/0659a62f-0046-4cf4-a4c3-1bbf2892bd44
+  - Note: Duke repository did not respond to the script; try in a browser
+  - Save as: `2022-strategies-for-artifact-correction-and-motion-monitoring-in-mri.pdf`
+- [ ] **Delay-structure-based pulser quantization for low-complexity 2D ultrasound arrays** (2026)
+  - DOI: [10.5370/KIEE.2026.75.7.1591](https://doi.org/10.5370/KIEE.2026.75.7.1591)
+  - Link: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12890083
+  - Note: DBpia; PDF not tried, probably needs a login
+  - Save as: `2026-delay-structure-based-pulser-quantization-for-low-complexity-2d.pdf`
+- [ ] **Development of an optically emulated computed tomography scanner for college education** (2026)
+  - DOI: [10.1186/s42492-025-00211-z](https://doi.org/10.1186/s42492-025-00211-z)
+  - Note: open access (CC BY); also https://europepmc.org/articles/PMC12808011 ; site refuses scripted downloads; should open in a browser
+  - Save as: `2026-development-of-an-optically-emulated-computed-tomography-scanner-for.pdf`
+- [ ] **A Robotic Simulation Environment for Ultrasound Imaging of Soft Tissue** (2026)
+  - DOI: [10.1109/ismr69606.2026.11536413](https://doi.org/10.1109/ismr69606.2026.11536413)
+  - Link: https://ieeexplore.ieee.org/document/11536413/
+  - Note: no free copy found; needs IEEE / publisher access
+  - Save as: `2026-a-robotic-simulation-environment-for-ultrasound-imaging-of-soft-tissue.pdf`
+- [ ] **Design and experimental validation of an Ultrasound Doppler Velocimetry platform for flow measurements in the DRESDYN precession experiment** (2026)
+  - DOI: [10.1016/j.flowmeasinst.2026.103760](https://doi.org/10.1016/j.flowmeasinst.2026.103760)
+  - Link: https://www.sciencedirect.com/science/article/pii/S0955598626005741
+  - Link: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6946751
+  - Note: open access (CC BY); site refuses scripted downloads; should open in a browser
+  - Save as: `2026-design-and-experimental-validation-of-an-ultrasound-doppler.pdf`
+- [ ] **Ultrasonic guided wave transducers and electronic system design for structural health monitoring** (2025)
+  - DOI: [10.1109/ojuffc.2025.3630590](https://doi.org/10.1109/ojuffc.2025.3630590)
+  - Link: https://ieeexplore.ieee.org/abstract/document/11232463
+  - Note: open access (IEEE OJUFFC); https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11232463
+  - Save as: `2025-ultrasonic-guided-wave-transducers-and-electronic-system-design-for.pdf`
+- [ ] **Emerging technologies and concepts for cardiovascular risk detection** (2025)
+  - DOI: [10.1201/9781003629832](https://doi.org/10.1201/9781003629832)
+  - Link: https://books.google.co.uk/books?hl=fr&lr=&id=jAxlEQAAQBAJ&oi=fnd&pg=PP1&dq=jonveaux+ultrasound&ots=JeDQyMCgy4&sig=67zLz1i6KjsmQVPHLHgPUOfhOso#v=onepage&q=jonveaux&f=false
+  - Note: book, closed access ; record at https://hal.science/hal-05124350
+  - Save as: `2025-emerging-technologies-and-concepts-for-cardiovascular-risk-detection.pdf`
+- [ ] **Survey on wireless ultrasound imaging** (2025)
+  - DOI: [10.1007/s12553-025-00976-6](https://doi.org/10.1007/s12553-025-00976-6)
+  - Link: https://link.springer.com/article/10.1007/s12553-025-00976-6
+  - Note: open access (CC BY); publisher returned a web page instead of the PDF; try in a browser
+  - Save as: `2025-survey-on-wireless-ultrasound-imaging.pdf`
+- [ ] **ModulUS: a sandbox for high-resolution wearable ultrasound development** (2025)
+  - DOI: [10.1109/ius62464.2025.11201551](https://doi.org/10.1109/ius62464.2025.11201551)
+  - Link: https://ieeexplore.ieee.org/abstract/document/11201551
+  - Note: no free copy found; needs IEEE / publisher access; possibly at https://cris.unibo.it/handle/11585/1040875
+  - Save as: `2025-modulus-a-sandbox-for-high-resolution-wearable-ultrasound-development.pdf`
+- [ ] **Electronic design considerations and system development for SHM with ultrasonic guided waves** (2024)
+  - DOI: [10.1109/uffc-js60046.2024.10794056](https://doi.org/10.1109/uffc-js60046.2024.10794056)
+  - Link: https://ieeexplore.ieee.org/abstract/document/10794056/
+  - Note: no free copy found; needs IEEE / publisher access
+  - Save as: `2024-electronic-design-considerations-and-system-development-for-shm-with.pdf`
+- [ ] **Implementation and evaluation of a reconfigurable system of conventional excitation and chirp encoded by PWM for ultrasound research** (2023)
+  - DOI: none found
+  - Link: http://riut.utfpr.edu.br/jspui/handle/1/32941
+  - Note: repository did not respond; other copy: http://repositorio.utfpr.edu.br:8080/jspui/bitstream/1/32941/1/sistemapulsoecoultrassom.pdf
+  - Save as: `2023-implementation-and-evaluation-of-a-reconfigurable-system-of.pdf`
+- [ ] **Design of a novel pulser for frequency selective-based power and data transmission** (2023)
+  - DOI: [10.1109/metroautomotive57488.2023.10219099](https://doi.org/10.1109/metroautomotive57488.2023.10219099)
+  - Link: https://cris.unibo.it/retrieve/handle/11585/950592/cebf417e-7317-4f30-b6e0-b52aa12489f4/Metro2023_postprint.pdf
+  - Note: open postprint; site refuses scripted downloads; should open in a browser
+  - Save as: `2023-design-of-a-novel-pulser-for-frequency-selective-based-power-and-data.pdf`
+- [ ] **Handheld bone densitometry configuration on development of bone model density testing** (2023)
+  - DOI: [10.1109/iotais60147.2023.10346057](https://doi.org/10.1109/iotais60147.2023.10346057)
+  - Link: https://ieeexplore.ieee.org/abstract/document/10346057
+  - Note: no free copy found; needs IEEE / publisher access
+  - Save as: `2023-handheld-bone-densitometry-configuration-on-development-of-bone-model.pdf`
+- [ ] **Low-cost and open-source super-resolution fluorescence microscope with autofocus for teaching and research** (2022)
+  - DOI: [10.1101/2022.02.22.481481](https://doi.org/10.1101/2022.02.22.481481)
+  - Link: https://www.biorxiv.org/content/10.1101/2022.02.22.481481v1.abstract
+  - Note: open preprint; bioRxiv rate-limited the script (429); try in a browser
+  - Save as: `2022-low-cost-and-open-source-super-resolution-fluorescence-microscope-with.pdf`
+- [ ] **Evaluation of respiration reproducibility of chest general X-ray examination using self-made respiratory synchronization device** (2021)
+  - DOI: none found
+  - Link: https://koreascience.kr/article/JAKO202102153781201.page
+  - Note: site did not respond to the script; try in a browser
+  - Save as: `2021-evaluation-of-respiration-reproducibility-of-chest-general-x-ray.pdf`
+- [ ] **Integrated RF/wireless coil and ultrasound-based sensors to enable wireless physiological motion monitoring in MRI** (2020)
+  - DOI: none found
+  - Link: https://cds.ismrm.org/protected/20MProceedings/PDFfiles/1282.html
+  - Note: ISMRM abstract, a web page rather than a PDF (save as PDF from the browser)
+  - Save as: `2020-integrated-rf-wireless-coil-and-ultrasound-based-sensors-to-enable.pdf`
+- [ ] **Estimation of liver respiratory motion using a surrogate signal based on a deep learning approach** (2020)
+  - DOI: none found
+  - Link: http://essay.utwente.nl/80478/
+  - Note: PDF not found by the script; try the thesis page in a browser
+  - Save as: `2020-estimation-of-liver-respiratory-motion-using-a-surrogate-signal-based.pdf`
+- [ ] **The case for a portable open-source 3D ultrasound: issues, benefits, and challenges** (2019)
+  - DOI: [10.1109/ultsym.2019.8926072](https://doi.org/10.1109/ultsym.2019.8926072)
+  - Note: closed access; needs IEEE access
+  - Save as: `2019-the-case-for-a-portable-open-source-3d-ultrasound-issues-benefits-and.pdf`

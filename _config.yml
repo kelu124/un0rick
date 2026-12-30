@@ -6,3 +6,6 @@ ga_tracking: UA-115122033-1
 ga_tracking_anonymize_ip: true # Use GDPR compliant Google Analytics settings (true by default)
 remote_theme: kelu124/just-the-docs
 permalink: /404.html
+# Working notes, not site pages
+exclude:
+  - pdf/TOADD.md

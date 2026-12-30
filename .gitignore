@@ -3,3 +3,4 @@ gh-pages/
 # Local copies of papers: keep out of the repo unless the licence allows hosting
 pdf/*
 !pdf/susanti-2023-a-mode-ultrasound-spectroscopy-3d-printed-bone.pdf
+!pdf/TOADD.md
