@@ -116,7 +116,7 @@ These publications directly used an un0rick-family board for experiments or data
 | 2024 | Development of a programmable open hardware device for ultrasonic-based NDT for internal defect detection in railway tracks | un0rick | [ITB thesis](https://digilib.itb.ac.id/gdl/view/83719/) |
 | 2024 | Ultrasonic-based NDT system for quality control in fabrication of lead brick | un0rick | [DOI: 10.20527](https://kinematika.ulm.ac.id/index.php/kinematika/article/view/323) |
 | 2024 | Defect detection in carbon fiber reinforced polymer using Pearson correlation from ultrasonic echo signals | un0rick | [DOI: 10.20527](https://kinematika.ulm.ac.id/index.php/kinematika/article/view/322) |
-| 2024 | Development of an open instrumentation system for ultrasonic testing in quality control of laboratory-scale laminated composite fabrication | un0rick | [ITB thesis](https://digilib.itb.ac.id/assets/files/2024/MjAyNCBUUyBJSyBZVVNVRiBHSVJJIFdJSkFZQSAyMzgyMjAxMCBDT1ZFUi5wZGY1.pdf) |
+| 2024 | Development of an open instrumentation system for ultrasonic testing in quality control of laboratory-scale laminated composite fabrication | un0rick | [ITB thesis](https://digilib.itb.ac.id/gdl/view_data/pengembangan-sistem-instrumentasi-terbuka-untuk-pengujian-ultrasonik-dalam-pengendalian-mutu-pembuatan-komposit-laminasi-skala-laboratorium) |
 | 2023 | Machine-learning-based real-time photoacoustic surface crack detection | un0rick | [MDPI](https://www.mdpi.com/2673-4591/56/1/92) |
 | 2021 | Evaluation of open source hardware for rapid prototyping of advanced ultrasonic testing methods (Bachelor thesis, TU Ilmenau) | un0rick | [PDF](https://github.com/kelu124/echomods/raw/master/include/community/Tim/bachelor_thesis.pdf) |
 
@@ -167,12 +167,12 @@ These publications reference un0rick publications without directly using the har
 | 2022 | Low-cost and open-source super-resolution fluorescence microscope with autofocus for teaching and research | [bioRxiv](https://www.biorxiv.org/content/10.1101/2022.02.22.481481v1.abstract) |
 | 2021 | Evaluation of respiration reproducibility of chest general X-ray examination using self-made respiratory synchronization device | [KoreaScience](https://koreascience.kr/article/JAKO202102153781201.page) |
 | 2021 | Ultrasound scanner — teaching tool | [DOI: 10.1088](https://iopscience.iop.org/article/10.1088/1361-6404/ac10b1/meta) |
-| 2021 | Development of a medical system to indicate risk of cardiovascular disease | [Nottingham](https://eprints.nottingham.ac.uk/69305/1/Denesh%20Sooriamoorthy%20PhD%20Thesis%20024958-official.pdf) |
+| 2021 | Development of a medical system to indicate risk of cardiovascular disease | [Nottingham](https://repository.nottingham.ac.uk/handle/123456789/39768) |
 | 2020 | Integrated RF/wireless coil and ultrasound-based sensors to enable wireless physiological motion monitoring in MRI | [ISMRM](https://cds.ismrm.org/protected/20MProceedings/PDFfiles/1282.html) |
 | 2020 | Estimation of liver respiratory motion using a surrogate signal based on a deep learning approach | [UTwente](http://essay.utwente.nl/80478/) |
 | 2019 | Open electronics for medical devices: state-of-art and unique advantages | [MDPI](https://www.mdpi.com/2079-9292/8/11/1256) |
 | 2019 | On the economic value of open source hardware — case study of an open source MRI scanner | [DOI: 10.5334](https://openhardware.metajnl.com/articles/10.5334/joh.14) |
-| 2019 | The case for a portable open-source 3D ultrasound: issues, benefits, and challenges | [DOI: 10.3390](https://www.mdpi.com/2079-9292/8/11/1256) |
+| 2019 | The case for a portable open-source 3D ultrasound: issues, benefits, and challenges | [DOI: 10.1109/ULTSYM.2019.8926072](https://doi.org/10.1109/ultsym.2019.8926072) |
 | 2019 | Ubiquitous object imaging using audio signals | [KIT](https://scholar.archive.org/work/gpon3mg7rzdepds3atd76wmcea/access/wayback/https://publikationen.bibliothek.kit.edu/1000117525/61981138#page=51) |
 
 
